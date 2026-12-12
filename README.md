@@ -19,6 +19,8 @@ Stop paying high monthly platform tiers and per-text markups just to recover aba
 
 ## Option 1 · 1-Prompt Setup (Claude Code / Antigravity / Cursor) — Fastest
 
+> **Built-in AI Agent Support:** This repo ships with [`SKILL.md`](SKILL.md) and [`CLAUDE.md`](CLAUDE.md) so Claude Code, Antigravity, and Cursor automatically know how to boot the server, configure Twilio/WhatsApp/Stripe/Shopify keys, simulate Text-to-Buy flows, preview SMS segments, and test compliance guardrails via the local REST API.
+
 Paste this single prompt into Claude Code, Antigravity, or Cursor:
 
 > *"Clone `https://github.com/utopis/open-sms-commerce`, run `./start.sh`, wait until `/api/health` responds on port 8113, and give me the local URL so I can test the Text-to-Buy simulator and connect my Twilio, WhatsApp, Stripe, and Shopify keys."*
@@ -130,6 +132,20 @@ Own your SMS & WhatsApp channel without paying per-text SaaS rent. Inside the **
 👉 **[Join the AI Commerce Community →](https://ai-commerce-community.up.railway.app)**
 
 ---
+
+---
+
+## Unlock All 13+ Free E-Commerce Repos & Private AI Agent Skills
+
+This tool is just **1 of 13+ open-source e-commerce SaaS replacements** built by the **[AI Commerce Community](https://ai-commerce-community.up.railway.app)** — covering Creative Analytics, 1st-Party Attribution, Store & Meta Ad Spy, GEO/SEO AI Search, AI Ad Ripper, Creator CRM, Landing Page Builder, MMM Budget Planner, Server-Side Tracking, AI Helpdesk, LTV Cohorts, AI Shopping Agent, and SMS Commerce.
+
+Inside the **[AI Commerce Community](https://ai-commerce-community.up.railway.app)** you get:
+- **Every free & member-only e-commerce repo** in one place (with `SKILL.md` agent setups for Claude Code, Antigravity & Cursor)
+- **Private agentic ad-creation, AI B-roll, and one-shot creative workflows**
+- **50%+ off frontier AI models** and 40+ 8- and 9-figure operators sharing what is working right now
+
+👉 **[Join the AI Commerce Community for all our other repos →](https://ai-commerce-community.up.railway.app)**
+
 
 ## License & Attribution
 
